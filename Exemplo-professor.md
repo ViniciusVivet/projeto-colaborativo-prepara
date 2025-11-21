@@ -17,3 +17,4 @@ projeto-colaborativo-prepara/
 ├── exemplo-professor.md
 └── alunos/
        └── (arquivos dos alunos serão aqui)
+Este arquivo foi criado como exemplo do professor Vivet.
